@@ -59,6 +59,7 @@
   <project path="packages/apps/PenguinLaboratory" name="Project-PenguinOS/penguin_packages_apps_PenguinLaboratory" remote="penguin" revision="celerity" />
   <project path="packages/apps/PenguinSetupWizard" name="Project-PenguinOS/packages_apps_PenguinSetupWizard" remote="penguin" revision="celerity" />
   <project path="packages/apps/PenguinSystemUI" name="Project-PenguinOS/penguin_packages_apps_PenguinSystemUI" remote="penguin" revision="celerity" />
+  <project path="packages/apps/PenguinWidgets" name="Project-PenguinOS/penguin_packages_apps_PenguinWidgets" remote="penguin" revision="celerity" />
   <remove-project name="AOSPA/android_packages_apps_Settings" />
   <project path="packages/apps/Settings" name="Project-PenguinOS/packages_apps_Settings" remote="penguin" revision="celerity" />
   <remove-project name="AOSPA/android_packages_apps_ThemePicker" />
