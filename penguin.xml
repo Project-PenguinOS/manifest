@@ -187,5 +187,7 @@
   <project path="vendor/qcom/common" name="Project-PenguinOS/vendor_qcom_common" remote="penguin" revision="celerity" />
   <project path="vendor/qcom/opensource/thermal-hal" name="Project-PenguinOS/android_hardware_qcom_thermal" remote="penguin" revision="celerity" />
   <project path="vendor/qcom/opensource/usb" name="Project-PenguinOS/android_vendor_qcom-opensource_usb" remote="penguin" revision="celerity" />
+  <remove-project name="platform/hardware/qcom/bootctrl" />
+  <project path="hardware/qcom/bootctrl" name="Project-PenguinOS/android_hardware_qcom_bootctrl" remote="penguin" revision="celerity" />
 
 </manifest>
