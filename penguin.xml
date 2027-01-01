@@ -159,6 +159,9 @@
   <remove-project name="platform/packages/inputmethods/LatinIME" />
   <project path="packages/inputmethods/LatinIME" name="Project-PenguinOS/penguin_packages_inputmethods_LatinIME" remote="penguin" revision="celerity" />
 
+  <!-- Penguin Browser source, 40 GB: repo init -g default,penguinbrowser -->
+  <project path="external/penguin-chromium/checkout/src" name="Project-PenguinOS/penguinbrowser" remote="penguin" revision="celerity" clone-depth="1" groups="notdefault,penguinbrowser" />
+
   <!-- WebView -->
   <remove-project name="platform/external/chromium-webview" />
   <project path="external/chromium-webview/patches" name="LineageOS/android_external_chromium-webview_patches" remote="github" groups="pdk" revision="main">
